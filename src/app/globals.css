@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "./additional.css";
 
 :root{--ink:#28332b;--muted:#73786f;--cream:#f8f7f2;--paper:#fffefa;--green:#405d49;--green-dark:#314737;--line:#e9e8df;--serif:var(--font-display),Georgia,serif;--sans:var(--font-sans),Arial,sans-serif}
 @theme inline{--color-background:var(--cream);--color-foreground:var(--ink);--font-sans:var(--font-sans);--font-mono:var(--font-mono)}
