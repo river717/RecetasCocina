@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# La Mesa · Recetas para disfrutar
 
-## Getting Started
+Aplicación web de recetas creada con Next.js 16, TypeScript y App Router. Permite descubrir recetas, buscarlas por nombre o categoría, consultar ingredientes y preparación, y guardar favoritas en el navegador.
 
-First, run the development server:
+## Requisitos
+
+- Node.js 22 o superior
+- npm 10 o superior
+
+## Instalación
+
+```bash
+git clone https://github.com/river717/RecetasCocina.git
+cd RecetasCocina
+npm install
+```
+
+## Configuración
+
+La aplicación no necesita claves ni variables de entorno para ejecutarse. Si se requiere personalizar una configuración local, copia `.env.example` como `.env.local` y completa las variables documentadas allí.
+
+## Uso
+
+Inicia el servidor de desarrollo:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abre [http://localhost:3000](http://localhost:3000). Para crear y servir la versión de producción localmente:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm run start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Funcionalidades
 
-## Learn More
+- Inicio con recetas destacadas.
+- Catálogo con búsqueda y filtros por categoría.
+- Página de detalle con ingredientes, porciones y preparación.
+- Colección de favoritos guardada en el navegador.
+- API JSON en `/api/recetas`.
+- Vistas adaptables a dispositivos móviles y escritorio.
 
-To learn more about Next.js, take a look at the following resources:
+## Despliegue
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Despliegue público en Vercel: **[URL del proyecto pendiente]**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Tecnologías
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Lucide React
