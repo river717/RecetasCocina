@@ -45,8 +45,9 @@ npm run start
 
 ## Despliegue
 
-Despliegue público en Vercel: **[URL del proyecto pendiente]**
+Despliegue público en Vercel: [https://recetas-cocina-flame.vercel.app/](https://recetas-cocina-flame.vercel.app/)
 
 ## Tecnologías
 
 Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Lucide React
+
